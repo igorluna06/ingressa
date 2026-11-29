@@ -15,7 +15,7 @@ Em vendas de ingressos, várias pessoas tentam comprar o mesmo assento ao mesmo 
 - Relatório de vendas por setor e por dia
 
 ## Stack
-Node.js · TypeScript · PostgreSQL · Prisma · Redis · BullMQ · Docker · GitHub Actions
+Java 21 · Spring Boot · Spring Data JPA · Spring Security · PostgreSQL · Flyway · Redis · RabbitMQ · JUnit 5 · Testcontainers · Docker · GitHub Actions
 
 ## Como rodar
 (em breve: `docker compose up`)
